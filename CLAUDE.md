@@ -9,3 +9,8 @@
   - `lessons/0002-keys-and-referential-integrity.html`
   - `reference/sql-server-object-hierarchy.html`
 - **工作規範**：請同步讀取並遵守本倉 `AGENTS.md` 中的技術教練作業指示。
+
+## 內部教案與規劃文件位址（2026-12-14 公私分離）
+- 本課程講師教案（`_lessons/`）與內部品質關卡／規劃文件統一收攏於私有倉庫：
+  - https://github.com/SKYPAI0326/private-course-lessons/tree/main/course-sql-server-instructor-training
+- 公開倉僅保留學員講義頁面、公開資源與 `_outlines/` 大綱。

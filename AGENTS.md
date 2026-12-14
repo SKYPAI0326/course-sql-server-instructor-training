@@ -32,3 +32,8 @@
 ## 開始時
 
 先按 `START-HERE.md` 進行基線與環境盤點；隨後依 `ROADMAP.md` 調整節奏。首堂使用 `lessons/0001-sql-server-object-hierarchy.html`，先讓使用者閉卷作答，再按答案教學。不可把既有問題答案直接寫成使用者已答。
+
+## 內部教案與規劃文件位址（2026-12-14 公私分離）
+- 本課程講師教案（`_lessons/`）與內部品質關卡／規劃文件統一收攏於私有倉庫：
+  - https://github.com/SKYPAI0326/private-course-lessons/tree/main/course-sql-server-instructor-training
+- 公開倉僅保留學員講義頁面、公開資源與 `_outlines/` 大綱。
